@@ -32,7 +32,7 @@
 ### Function Default Parameters
 
 	let today = new Date();
-	undefined
+
 	function makeDate(day, month = today.getMonth(), year = today.getFullYear()) {
 		return new Date(year, month, day).toDateString();
 	}
