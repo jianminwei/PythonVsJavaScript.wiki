@@ -49,3 +49,43 @@
 	makeDate(16,7,1999)
 	"Mon Aug 16 1999"
 
+### Promise
+
+	const SUCCESS = 1;
+	const FAIL = 2;
+
+        //Let's set the status to SUCCESS
+	var status = SUCCESS;
+
+	var promise = new Promise(function(resolve, reject) {
+	  // the function is executed automatically when the promise is constructed
+
+          // this logic mimic a real application logic.
+          // it runs 4 seconds, and status is taking from outside for demo purpose
+	  if (status == SUCCESS ) {
+		 setTimeout(() => resolve("completed"), 4000);
+	  } else {
+		 setTimeout(() => reject("failed"), 4000);
+	  }
+	}).then( s => console.log(s))
+	  .catch( s => console.log(s));
+	
+        //.then is executed
+	VM14732:14 completed
+
+        //Let's do another test, set the status to FAIL
+	status = FAIL;
+	
+	var promise = new Promise(function(resolve, reject) {
+	  // the function is executed automatically when the promise is constructed
+
+	  if (status == SUCCESS ) {
+		 setTimeout(() => resolve("completed"), 4000);
+	  } else {
+		 setTimeout(() => reject("failed"), 4000);
+	  }
+	}).then( s => console.log(s))
+	  .catch( s => console.log(s));
+	
+        //.catch is executed
+	VM14813:10 failed
