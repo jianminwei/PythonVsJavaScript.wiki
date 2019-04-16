@@ -59,8 +59,8 @@
 
 	var promise = new Promise(function(resolve, reject) {
 	  // the function is executed automatically when the promise is constructed
-          // this logic mimic a real application logic.
-          // it runs 4 seconds, and status is taking from outside for demo purpose
+	  // this logic mimic a real application logic.
+	  // it runs 4 seconds, and status is taking from outside for demo purpose
 	  if (status == SUCCESS ) {
 		 setTimeout(() => resolve("completed"), 4000);
 	  } else {
