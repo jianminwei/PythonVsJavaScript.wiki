@@ -54,12 +54,11 @@
 	const SUCCESS = 1;
 	const FAIL = 2;
 
-        //Let's set the status to SUCCESS
+	//Let's set the status to SUCCESS
 	var status = SUCCESS;
 
 	var promise = new Promise(function(resolve, reject) {
 	  // the function is executed automatically when the promise is constructed
-
           // this logic mimic a real application logic.
           // it runs 4 seconds, and status is taking from outside for demo purpose
 	  if (status == SUCCESS ) {
@@ -70,10 +69,10 @@
 	}).then( s => console.log(s))
 	  .catch( s => console.log(s));
 	
-        //.then is executed
+	//.then is executed
 	VM14732:14 completed
 
-        //Let's do another test, set the status to FAIL
+	//Let's do another test, set the status to FAIL
 	status = FAIL;
 	
 	var promise = new Promise(function(resolve, reject) {
@@ -87,5 +86,5 @@
 	}).then( s => console.log(s))
 	  .catch( s => console.log(s));
 	
-        //.catch is executed
+	//.catch is executed
 	VM14813:10 failed
