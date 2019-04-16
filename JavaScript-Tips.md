@@ -89,4 +89,4 @@
 	//.catch is executed
 	VM14813:10 failed
 
-        A good site about promise https://javascript.info/promise-basics
+        A good site about promise (https://javascript.info/promise-basics)
