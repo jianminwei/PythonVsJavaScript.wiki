@@ -89,12 +89,10 @@
 	//.catch is executed
 	VM14813:10 failed
 
-
 ### Curly braces { } versus parenthesis ( ) in ReactJS
 
-#### How braces { } are used?
-
-1) Curly braces { } are special syntax in JSX. It is used to evaluate a JavaScript expression during compilation. A JavaScript expression can be a variable, function, an object, or any code that resolves into a value.
+        Curly braces { } are special syntax in JSX. It is used to evaluate a JavaScript expression during compilation. A 
+        JavaScript expression can be a variable, function, an object, or any code that resolves into a value.
    
 	const yellowStyle={color: 'yellow'} 
 	<Star style={yellowStyle} />
