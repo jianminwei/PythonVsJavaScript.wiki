@@ -103,12 +103,12 @@ In ReactJS and ES6 Javascript syntax, it can be confusing when to use curly brac
 
 1) Curly braces { } are special syntax in JSX. It is used to evaluate a JavaScript expression during compilation. A JavaScript expression can be a variable, function, an object, or any code that resolves into a value.
    
-    const yellowStyle={color: 'yellow'} 
-    <Star style={yellowStyle} />
+      const yellowStyle={color: 'yellow'} 
+      <Star style={yellowStyle} />
 
-   which is same as
+      which is same as
 
-   <Star style={{color: 'yellow'}} />
+      <Star style={{color: 'yellow'}} />
 
 2) This is not be confused with Class methods in ES6 which also uses curly braces { }
 
