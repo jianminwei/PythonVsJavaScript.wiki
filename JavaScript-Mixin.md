@@ -1,7 +1,6 @@
 [This is an example from this link](https://javascript.info/mixins)
 
-        The simplest way to make a mixin in JavaScript is to make an object with useful methods, 
-        so that we can easily merge them into a prototype of any class.
+The simplest way to make a mixin in JavaScript is to make an object with useful methods, so that we can easily merge them into a prototype of any class.
 
 		// mixin
 		let sayHiMixin = {
