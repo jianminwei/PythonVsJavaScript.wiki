@@ -127,8 +127,7 @@
          }
 
 
-### Parenthesis are used to group multiline of codes on JavaScript returnstatement so to prevent semicolon inserted 
-### automatically in the wrong place.
+### Parenthesis are used to group multiline of codes on JavaScript returnstatement so to prevent semicolon inserted automatically in the wrong place.
 
         It is not necessary to add a semicolon in JavaScript. JavaScript engine automatically inserts a 
         semicolon at the first possible opportunity on a line after a return statement. If the JavaScript 
