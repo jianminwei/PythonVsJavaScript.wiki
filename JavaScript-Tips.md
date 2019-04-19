@@ -105,12 +105,16 @@ In ReactJS and ES6 Javascript syntax, it can be confusing when to use curly brac
 Let’s take an example.
 
 Evaluating a JavaScript variable
-const yellowStyle={color: 'yellow'} 
-<Star style={yellowStyle} />
+
+   const yellowStyle={color: 'yellow'} 
+   <Star style={yellowStyle} />
+
 which is same as
 
-<Star style={{color: 'yellow'}} />
+   <Star style={{color: 'yellow'}} />
+
 Evaluating a function or an event handler
+
 class PopUp extends React.Component {
   // es7 way of setting default state
   state = {
@@ -147,13 +151,18 @@ console.log(stars.size); // 5
 
 
 ### How parenthesis ( ) are used?
+
 Parenthesis are used in an arrow function to return an object.
+
 () => ({ name: 'Amanda' })  // Shorthand to return an object
+
 That is equivalent to
 
 () => {
    return { name : 'Amanda' }
 }
+
+
 2. Parenthesis are used to group multiline of codes on JavaScript returnstatement so to prevent semicolon inserted automatically in the wrong place.
 
 Let’s talk about some fundamentals.
@@ -188,6 +197,7 @@ class StarsComponent {
             </div>) // <--JavaScript engine inserts semicolon here
   }
 }
+
 Why? When you place your opening bracket on the same line as return:
 
 return (
