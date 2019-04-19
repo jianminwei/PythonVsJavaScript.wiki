@@ -99,12 +99,12 @@ from link https://medium.com/@leannezhang/curly-braces-versus-parenthesis-in-rea
 
 In ReactJS and ES6 Javascript syntax, it can be confusing when to use curly braces { } and when to use parenthesis ( ).
 
-### How braces { } are used?
+#### How braces { } are used?
 
 1) Curly braces { } are special syntax in JSX. It is used to evaluate a JavaScript expression during compilation. A JavaScript expression can be a variable, function, an object, or any code that resolves into a value.
-Let’s take an example.
-
-Evaluating a JavaScript variable
+   
+   `const yellowStyle={color: 'yellow'} 
+   <Star style={yellowStyle} />`
 
    const yellowStyle={color: 'yellow'} 
    <Star style={yellowStyle} />
