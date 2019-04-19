@@ -103,49 +103,25 @@ In ReactJS and ES6 Javascript syntax, it can be confusing when to use curly brac
 
 1) Curly braces { } are special syntax in JSX. It is used to evaluate a JavaScript expression during compilation. A JavaScript expression can be a variable, function, an object, or any code that resolves into a value.
    
->    const yellowStyle={color: 'yellow'} 
->    <Star style={yellowStyle} />
+    const yellowStyle={color: 'yellow'} 
+    <Star style={yellowStyle} />
 
    which is same as
 
    <Star style={{color: 'yellow'}} />
 
-Evaluating a function or an event handler
-
-class PopUp extends React.Component {
-  // es7 way of setting default state
-  state = {
-    visible: true;
-  }
-  render() {
-    return <Modal onClose={this._handleClose}/>;
-  }
-  _handleClose = () => {
-    this.setState({ visible: false });
-  }
-}
-
-
 2) This is not be confused with Class methods in ES6 which also uses curly braces { }
-class StarsComponent {
-  constructor(size) {
-    this.size = size;
-  }
-  // Curly braces are used to define a method body in a class
-  get size() {
-    return this.size;
-  }
-  
-  // ReactJS library comes with a predefined render() method
-  render() {
-    return <div>*</div>;
-  }
-}
 
-const stars = new StarsComponent(5);
-
-console.log(stars.size); // 5
-
+   class StarsComponent {
+       constructor(size) {
+       this.size = size;
+     }
+     
+     // Curly braces are used to define a method body in a class
+     get size() {
+       return this.size;
+     }
+  }
 
 ### How parenthesis ( ) are used?
 
