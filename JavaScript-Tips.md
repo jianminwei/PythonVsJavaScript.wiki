@@ -116,59 +116,61 @@
 
 ### How parenthesis ( ) are used?
 
-Parenthesis are used in an arrow function to return an object.
+      Parenthesis are used in an arrow function to return an object.
 
-() => ({ name: 'Amanda' })  // Shorthand to return an object
+         () => ({ name: 'Amanda' })  // Shorthand to return an object
 
-That is equivalent to
+      That is equivalent to
 
-() => {
-   return { name : 'Amanda' }
-}
+         () => {
+            return { name : 'Amanda' }
+         }
 
 
-2. Parenthesis are used to group multiline of codes on JavaScript returnstatement so to prevent semicolon inserted automatically in the wrong place.
+### Parenthesis are used to group multiline of codes on JavaScript returnstatement so to prevent semicolon inserted 
+### automatically in the wrong place.
 
-Let’s talk about some fundamentals.
+        It is not necessary to add a semicolon in JavaScript. JavaScript engine automatically inserts a 
+        semicolon at the first possible opportunity on a line after a return statement. If the JavaScript 
+        engine places the semicolon where it should not be, your code won’t compile.
 
-It is not necessary to add a semicolon in JavaScript. JavaScript engine automatically inserts a semicolon at the first possible opportunity on a line after a return statement. If the JavaScript engine places the semicolon where it should not be, your code won’t compile.
+        this doesn’t compile.
 
-Let’s take a look at the following code.
-
-Ney, this doesn’t compile.
-class StarsComponent {
-  constructor(size) {
-    this.size = size;
-  }
+        class StarsComponent {
+           constructor(size) {
+             this.size = size;
+           }
   
-  render() {
-    return <div>  // <--JavaScript engine inserts semicolon here
-           *
-           </div>
-  }
-}
+           render() {
+             return <div>  // <--JavaScript engine inserts semicolon here
+                *
+            </div>
+          }
+        }
 
 
-Yay, this works.
-class StarsComponent {
-  constructor(size) {
-    this.size = size;
-  }
+        this works:
+
+        class StarsComponent {
+           constructor(size) {
+              this.size = size;
+           }
   
-  render() {
-    return (<div> 
-            *
-            </div>) // <--JavaScript engine inserts semicolon here
-  }
-}
+           render() {
+             return (<div> 
+               *
+             </div>) // <--JavaScript engine inserts semicolon here
+           }
+       }
 
-Why? When you place your opening bracket on the same line as return:
+       Why? When you place your opening bracket on the same line as return:
 
-return (
-You are telling JavaScript engine that it can’t automatically insert a semicolon until the bracket is closed.
+       return (
+       You are telling JavaScript engine that it can’t automatically insert a semicolon until the bracket is closed.
 
-return (
-    ... 
-    ...
-); <-- inserts semicolon at the end of parenthesis
-For a single line statement, we don’t need to wrap it inside brackets.
+       return (
+         ... 
+         ...
+      ); <-- inserts semicolon at the end of parenthesis
+
+      For a single line statement, we don’t need to wrap it inside brackets.
