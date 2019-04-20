@@ -2,7 +2,7 @@
 
     const person = {name: "Joe", age: 25}
 
-    The key to create an object clone is to use spread ...
+    **The key to create an object clone is to use spread ...**
 
     {...person}
 
@@ -12,5 +12,12 @@
       name: "joe"
       __proto__: Object
 
+
+    **Now to create a clone, but change some properties**
+
+    const person2 = {...person, age: person.age + 1}
+
+    person2
+    {name: "joe", age: 26}
 
 
