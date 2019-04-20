@@ -1,0 +1,16 @@
+### The idea here is to produce a new object, but keep the the original object immutable
+
+    const person = {name: "Joe", age: 25}
+
+    The key to create an object clone is to use spread ...
+
+    {...person}
+
+    Here is the output from above in chrome dev tools.
+    {name: "joe", age: 25}
+      age: 25
+      name: "joe"
+      __proto__: Object
+
+
+
